@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Link, Navigate } from 'react-router-dom';
 import Navigation from './components/Navigation';
 import Home from './pages/Home';
 import Programs from './pages/Programs';
@@ -8,7 +8,8 @@ import Contact from './pages/Contact';
 import HybridSchedule from './pages/HybridSchedule';
 import Forms from './pages/Forms';
 import ClubTeams from './pages/ClubTeams';
-import Academy from './pages/Academy';
+// Academy page source remains in src/pages/Academy.js so it can be restored later.
+// Public routes redirect home while the Academy program is halted.
 
 function App() {
   return (
@@ -22,9 +23,9 @@ function App() {
         <Route path="/hybrid-schedule" element={<HybridSchedule />} />
         <Route path="/forms" element={<Forms />} />
         <Route path="/club-teams" element={<ClubTeams />} />
-        <Route path="/academy" element={<Academy />} />
+        <Route path="/academy" element={<Navigate to="/" replace />} />
         <Route path="/hybrid-program" element={<HybridSchedule />} />
-        <Route path="/academy-program" element={<Academy />} />
+        <Route path="/academy-program" element={<Navigate to="/" replace />} />
         <Route path="/parent-forms" element={<Forms />} />
         <Route path="/2026-2027-coaching-staff" element={<Coaches />} />
       </Routes>

@@ -2,7 +2,6 @@ import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
 const links = [
-  { to: '/academy', label: 'Academy', match: ['/academy', '/academy-program'] },
   { to: '/hybrid-schedule', label: 'Hybrid', match: ['/hybrid-schedule', '/hybrid-program'] },
   { to: '/club-teams', label: 'Club', match: ['/club-teams'] },
 ];

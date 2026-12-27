@@ -9,8 +9,7 @@ const EmblemLoader = React.lazy(() => import('../components/EmblemLoader'));
 
 const stats = [
   { num: '2010', label: 'Established', sub: 'Founders Brian and Theresa Sanchez' },
-  { num: '3', label: 'Program Levels', sub: 'Club, Hybrid, Academy' },
-  { num: '$20', label: 'Academy Session', sub: 'Pay only for practices you attend' },
+  { num: '2', label: 'Program Levels', sub: 'Club and Hybrid' },
   { num: '✓', label: 'Sun Country Region', sub: 'Member of SURVA / USA Volleyball' },
 ];
 
@@ -23,25 +22,25 @@ const programs = [
   {
     title: 'Hybrid Program',
     path: '/hybrid-schedule',
-    desc: 'Not quite Academy and not quite Club. Competitive teams competing locally at a low cost.',
+    desc: 'Competitive teams competing locally at a low cost.',
   },
-  {
-    title: 'Academy Program',
-    path: '/academy',
-    desc: 'Specialized training offered by master coaches. Serving, passing, setting, hitting, blocking, positional training, and more.',
-  },
+  // Hidden while Academy is halted. Restore with the Academy page:
+  // {
+  //   title: 'Academy Program',
+  //   path: '/academy',
+  //   desc: 'Specialized training offered by master coaches. Serving, passing, setting, hitting, blocking, positional training, and more.',
+  // },
 ];
 
 const whyAngels = [
   { title: 'Expert Coaching', desc: 'Master coaches with decades of combined experience, certifications, and a track record of developing collegiate athletes.' },
   { title: 'Proven Results', desc: 'Developing athletes since 2010, including players who have gone on to compete at the collegiate level.' },
-  { title: 'Better Value', desc: 'Academy training at $20 a session, and a Hybrid program built as a lower-cost way to play local tournaments.' },
+  { title: 'Better Value', desc: 'A Hybrid program built as a lower-cost way to play local tournaments.' },
 ];
 
 export default function Home() {
   const navigate = useNavigate();
   const [statsRef, statsVisible] = useScrollReveal();
-  const [academyRef, academyVisible] = useScrollReveal();
   const [programsRef, programsVisible] = useScrollReveal();
   const [whyRef, whyVisible] = useScrollReveal();
   const [skipIntro] = useState(shouldSkipIntro);
@@ -87,14 +86,8 @@ export default function Home() {
             </p>
             <div className={`flex gap-4 flex-wrap ${introDone ? 'animate-fade-up-2' : ''}`}>
               <button
-                onClick={() => navigate('/academy')}
-                className="bg-maroon-light hover:bg-white text-ink font-bold px-8 py-3 shadow-lg transition-colors"
-              >
-                Angels Academy
-              </button>
-              <button
                 onClick={() => navigate('/programs')}
-                className="border border-white/40 hover:border-white text-white font-bold px-8 py-3 transition-colors"
+                className="bg-maroon-light hover:bg-white text-ink font-bold px-8 py-3 shadow-lg transition-colors"
               >
                 View Programs
               </button>
@@ -130,8 +123,9 @@ export default function Home() {
         <div className="divider-cut bg-paper" aria-hidden="true" />
       </section>
 
+      {/* Angels Academy home section hidden while the program is halted.
       <section className="bg-paper py-24 px-6">
-        <div ref={academyRef} className={`max-w-7xl mx-auto reveal ${academyVisible ? 'is-visible' : ''}`}>
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10">
             <h2 className="font-display text-5xl font-bold text-ink mb-4 uppercase tracking-tight">Angels Academy</h2>
             <div className="h-1 w-20 bg-maroon rule-cut" />
@@ -171,6 +165,7 @@ export default function Home() {
           </button>
         </div>
       </section>
+      */}
 
       <section className="relative bg-taupe-light py-24 px-6">
         <div ref={programsRef} className={`max-w-7xl mx-auto reveal ${programsVisible ? 'is-visible' : ''}`}>
@@ -179,7 +174,7 @@ export default function Home() {
             <div className="h-1 w-20 bg-maroon rule-cut" />
             <p className="text-ink/70 mt-4">2026-2027 season</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {programs.map((item) => (
               <div key={item.title} className="card-cut bg-white p-8 flex flex-col">
                 <h3 className="font-display text-2xl font-bold text-ink uppercase mb-3">{item.title}</h3>
