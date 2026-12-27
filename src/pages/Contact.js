@@ -5,7 +5,6 @@ import useScrollReveal from '../hooks/useScrollReveal';
 const leadership = [
   { name: 'Brian Sanchez', title: 'Founder, Club Director', handbook: 'Handbook: Executive Director', email: 'Brian@angelsofalbuquerque.com' },
   { name: 'Theresa Sanchez', title: 'Founder, Co-Director', handbook: 'Handbook: Associate Director', email: 'Theresa@angelsofalbuquerque.com' },
-  { name: 'Lucy Mora', title: 'Treasurer', handbook: 'Listed in the 2026-27 Club Handbook', email: 'Lucy@angelsofalbuquerque.com' },
 ];
 
 export default function Contact() {
