@@ -6,7 +6,6 @@ const links = [
   { to: '/', label: 'Home', match: ['/'] },
   { to: '/club-teams', label: 'Club Teams', match: ['/club-teams'] },
   { to: '/hybrid-schedule', label: 'Hybrid Program', match: ['/hybrid-schedule', '/hybrid-program'] },
-  { to: '/academy', label: 'Academy Program', match: ['/academy', '/academy-program'] },
   { to: '/forms', label: 'Parent Forms', match: ['/forms', '/parent-forms'] },
   { to: '/coaches', label: '2026-2027 Coaching Staff', match: ['/coaches', '/2026-2027-coaching-staff'] },
 ];

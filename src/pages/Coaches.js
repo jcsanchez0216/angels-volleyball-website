@@ -27,11 +27,13 @@ const coaches = [
   },
   {
     name: 'Mariah Sanchez',
-    title: 'Angels of Albuquerque Academy Director',
+    title: 'Angels of Albuquerque Coach',
     level: 'Club Coach',
     paragraphs: [
-      'Angels of Albuquerque Academy Director and Angels Alumni, Mariah Sanchez has been passionate about volleyball since the age of 12 and has played competitive club volleyball since 2010. A former player for Cibola High School, Mariah competed at a high level throughout her career, including qualifying for Nationals.',
-      'Since beginning her coaching career in 2018, Mariah has dedicated herself to developing athletes both on and off the court. As an Academy Coach and Director, she specializes in building strong fundamentals and creating well-rounded players with expertise in setting, serving, passing, and hitting. Her coaching style emphasizes discipline, hard work, and confidence while helping athletes grow into complete competitors.',
+      // Original: 'Angels of Albuquerque Academy Director and Angels Alumni, Mariah Sanchez...'
+      'Angels Alumni, Mariah Sanchez has been passionate about volleyball since the age of 12 and has played competitive club volleyball since 2010. A former player for Cibola High School, Mariah competed at a high level throughout her career, including qualifying for Nationals.',
+      // Original: 'As an Academy Coach and Director, she specializes in building strong fundamentals...'
+      'Since beginning her coaching career in 2018, Mariah has dedicated herself to developing athletes both on and off the court. She specializes in building strong fundamentals and creating well-rounded players with expertise in setting, serving, passing, and hitting. Her coaching style emphasizes discipline, hard work, and confidence while helping athletes grow into complete competitors.',
       'Mariah is also deeply focused on strength and conditioning, healthy lifestyle habits, nutrition, overall wellbeing, and mental toughness. Fully invested in each athlete’s personal and athletic development, she is committed to helping players reach their highest potential while creating a positive and supportive environment for growth.',
     ],
   },

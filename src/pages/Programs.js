@@ -3,21 +3,22 @@ import { useNavigate } from 'react-router-dom';
 import useScrollReveal from '../hooks/useScrollReveal';
 
 const programs = [
-  {
-    name: 'Academy',
-    price: '$20/session',
-    age: 'Ages 11–17',
-    description: 'Specialized training offered by master coaches: serving, passing, setting, hitting, blocking, positional training, and more.',
-    details: 'Tuesdays and Thursdays, 5:30–7:00 PM, at the LBJ Middle School west-side gym. Pay online or at the gym, and only for the days you attend. The academy description also welcomes athletes ages 10–17.',
-    path: '/academy',
-    linkLabel: 'Academy details',
-  },
+  // Academy card hidden while the program is halted. Restore with src/pages/Academy.js:
+  // {
+  //   name: 'Academy',
+  //   price: '$20/session',
+  //   age: 'Ages 11–17',
+  //   description: 'Specialized training offered by master coaches: serving, passing, setting, hitting, blocking, positional training, and more.',
+  //   details: 'Tuesdays and Thursdays, 5:30–7:00 PM, at the LBJ Middle School west-side gym. Pay online or at the gym, and only for the days you attend. The academy description also welcomes athletes ages 10–17.',
+  //   path: '/academy',
+  //   linkLabel: 'Academy details',
+  // },
   {
     name: 'Hybrid',
     price: '$2,100 total',
     age: 'Local tournaments',
-    description: 'Not quite Academy and not quite Club. Competitive teams competing locally at a low cost.',
-    details: 'Teams are formed through tryouts and academy evaluations. Days, times, and locations are still TBD. An optional Durango tournament in April has an extra charge.',
+    description: 'Competitive teams competing locally at a low cost.',
+    details: 'Teams are formed through tryouts. Days, times, and locations are still TBD. An optional Durango tournament in April has an extra charge.',
     path: '/hybrid-schedule',
     linkLabel: 'Schedule and cost',
   },
@@ -33,7 +34,7 @@ const programs = [
 ];
 
 const included = [
-  { title: 'Three programs', desc: 'Academy training, Hybrid local teams, and Club teams at local, regional, and national level.' },
+  { title: 'Two programs', desc: 'Hybrid local teams and Club teams at local, regional, and national level.' },
   { title: 'Certified coaches', desc: 'The handbook says every Angels coach is IMPACT and SafeSport certified, registered with USAV, and background-checked.' },
   { title: 'Sun Country Region', desc: 'The club is a member of SURVA, the Sun Country Region of USA Volleyball.' },
   { title: 'Parent paperwork', desc: 'Handbook, codes of conduct, and the USAV medical release (without notary) are available to download.' },
@@ -52,14 +53,14 @@ export default function Programs() {
           <h1 className="font-display text-5xl font-bold text-ink mb-4 uppercase tracking-tight">Our Programs</h1>
           <div className="h-1 w-20 bg-maroon mb-8 rule-cut" />
           <p className="text-xl text-ink/70 max-w-2xl leading-relaxed">
-            2026-2027 season. Academy, Hybrid, and Club — each with its own schedule and cost.
+            2026-2027 season. Hybrid and Club — each with its own schedule and cost.
           </p>
         </div>
         <div className="divider-cut bg-paper" aria-hidden="true" />
       </section>
 
       <section className="relative py-24 px-6 bg-paper">
-        <div ref={cardsRef} className={`max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 reveal ${cardsVisible ? 'is-visible' : ''}`}>
+        <div ref={cardsRef} className={`max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 reveal ${cardsVisible ? 'is-visible' : ''}`}>
           {programs.map((prog) => (
             <div key={prog.name} className="card-cut bg-taupe-light overflow-hidden flex flex-col">
               <div className="bg-maroon px-8 py-8 text-white">
