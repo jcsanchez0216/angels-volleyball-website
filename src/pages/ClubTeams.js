@@ -136,6 +136,10 @@ export default function ClubTeams() {
             Coaches will be assigned after tryouts. For a list of current coaches, see the{' '}
             <Link to="/coaches" className="font-bold text-maroon hover:text-maroon-dark">2026-2027 Coaching Staff</Link>.
           </p>
+          <p className="text-ink/80 mt-3">
+            2026-2027 team schedules, practice times, and payment plans are on the{' '}
+            <Link to="/teams" className="font-bold text-maroon hover:text-maroon-dark">Teams</Link> page.
+          </p>
         </div>
       </section>
 

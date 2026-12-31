@@ -8,6 +8,8 @@ import Contact from './pages/Contact';
 import HybridSchedule from './pages/HybridSchedule';
 import Forms from './pages/Forms';
 import ClubTeams from './pages/ClubTeams';
+import Teams from './pages/Teams';
+import TeamDetail from './pages/TeamDetail';
 // Academy page source remains in src/pages/Academy.js so it can be restored later.
 // Public routes redirect home while the Academy program is halted.
 
@@ -23,6 +25,8 @@ function App() {
         <Route path="/hybrid-schedule" element={<HybridSchedule />} />
         <Route path="/forms" element={<Forms />} />
         <Route path="/club-teams" element={<ClubTeams />} />
+        <Route path="/teams" element={<Teams />} />
+        <Route path="/teams/:slug" element={<TeamDetail />} />
         <Route path="/academy" element={<Navigate to="/" replace />} />
         <Route path="/hybrid-program" element={<HybridSchedule />} />
         <Route path="/academy-program" element={<Navigate to="/" replace />} />

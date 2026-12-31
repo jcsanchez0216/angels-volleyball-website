@@ -5,10 +5,15 @@ import { Menu, X } from 'lucide-react';
 const links = [
   { to: '/', label: 'Home', match: ['/'] },
   { to: '/club-teams', label: 'Club Teams', match: ['/club-teams'] },
+  { to: '/teams', label: 'Teams', match: ['/teams'], prefix: '/teams/' },
   { to: '/hybrid-schedule', label: 'Hybrid Program', match: ['/hybrid-schedule', '/hybrid-program'] },
   { to: '/forms', label: 'Parent Forms', match: ['/forms', '/parent-forms'] },
   { to: '/coaches', label: '2026-2027 Coaching Staff', match: ['/coaches', '/2026-2027-coaching-staff'] },
 ];
+
+function isActive(link, pathname) {
+  return link.match.includes(pathname) || (link.prefix && pathname.startsWith(link.prefix));
+}
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -24,7 +29,7 @@ export default function Navigation() {
 
           <div className="hidden lg:flex flex-wrap justify-end gap-x-5 gap-y-2 items-center">
             {links.map((link) => {
-              const active = link.match.includes(location.pathname);
+              const active = isActive(link, location.pathname);
               return (
                 <Link
                   key={link.to}
