@@ -195,8 +195,8 @@ export const teams = [
     slug: '13s-14s',
     name: '13s/14s',
     coaches: [
-      { firstName: 'Melanie', onStaffPage: false },
-      { firstName: 'Alex', onStaffPage: false },
+      { firstName: 'Melanie', onStaffPage: true },
+      { firstName: 'Alex', onStaffPage: true },
     ],
     practice: {
       days: 'Tuesdays & Thursdays',
@@ -212,7 +212,7 @@ export const teams = [
     name: '14s',
     coaches: [
       { firstName: 'Mariah', onStaffPage: true },
-      { firstName: 'Alyssa', onStaffPage: false },
+      { firstName: 'Alyssa', onStaffPage: true },
     ],
     practice: {
       days: 'Tuesdays & Thursdays',
