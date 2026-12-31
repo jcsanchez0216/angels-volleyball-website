@@ -10,12 +10,12 @@ const levels = [
     total: '$2,700',
     monthly: '$375',
     schedule: [
-      { month: 'December', events: ['Chili Spike (JAN 2-3) Alb. NM'] },
-      { month: 'January', events: ['El Paso Region Preliminary (JAN/FEB TBD) El Paso, TX'] },
-      { month: 'February', events: ['Cactus Mini Tournament (FEB TBD) Alb. NM'] },
-      { month: 'March', events: ['ARVC Shamrock Shenanigans (MAR TBD) Alb. NM', 'Alb. Preliminary (MAR TBD) Alb. NM'] },
-      { month: 'April', events: ['ARVC Spring Slam (APR TBD) Alb. NM', 'Diggin’ it in Durango (APR TBD) Durango, CO'] },
-      { month: 'May', events: ['SURVA Championship (MAY TBD) Alb. NM'] },
+      { month: 'December', events: ['Chili Spike (TBD), Alb. NM'] },
+      { month: 'January', events: ['El Paso Region Preliminary (TBD), El Paso, TX'] },
+      { month: 'February', events: ['Cactus Mini Tournament (TBD), Alb. NM'] },
+      { month: 'March', events: ['ARVC Shamrock Shenanigans (TBD), Alb. NM', 'Alb. Preliminary (TBD), Alb. NM'] },
+      { month: 'April', events: ['ARVC Spring Slam (TBD), Alb. NM', 'Diggin’ it in Durango (TBD), Durango, CO'] },
+      { month: 'May', events: ['SURVA Championship (TBD), Alb. NM'] },
     ],
   },
   {
@@ -24,11 +24,11 @@ const levels = [
     total: '$3,300',
     monthly: '$525',
     schedule: [
-      { month: 'January', events: ['Chili Spike (JAN 2-3) Alb. NM', 'Amarillo Region Preliminary (JAN TBD) Amarillo, TX'] },
-      { month: 'February', events: ['El Paso Region Preliminary (JAN/FEB TBD) El Paso, TX', 'Presidente Picante (FEB TBD) Alb. NM'] },
-      { month: 'March', events: ['Alb. Preliminary (MAR TBD) Alb. NM'] },
-      { month: 'April', events: ['ARVC Spring Slam (APR TBD) Alb. NM', 'Diggin’ it in Durango (APR TBD) Durango, CO'] },
-      { month: 'May', events: ['SURVA Championship (MAY TBD) Alb. NM'] },
+      { month: 'January', events: ['Chili Spike (TBD), Alb. NM', 'Amarillo Region Preliminary (TBD), Amarillo, TX'] },
+      { month: 'February', events: ['El Paso Region Preliminary (TBD), El Paso, TX', 'Presidente Picante (TBD), Alb. NM'] },
+      { month: 'March', events: ['Alb. Preliminary (TBD), Alb. NM'] },
+      { month: 'April', events: ['ARVC Spring Slam (TBD), Alb. NM', 'Diggin’ it in Durango (TBD), Durango, CO'] },
+      { month: 'May', events: ['SURVA Championship (TBD), Alb. NM'] },
     ],
   },
   {
@@ -37,12 +37,12 @@ const levels = [
     total: '$3,700',
     monthly: '$625',
     schedule: [
-      { month: 'December', events: ['DCVA Candy Cane Challenge (DEC 12-13) Alb. NM'] },
-      { month: 'January', events: ['Chili Spike (JAN 2-3) Alb. NM', 'Tucson Cactus Invitational (JAN 16-17), Tucson, AZ'] },
-      { month: 'February', events: ['El Paso Region Preliminary (JAN/FEB TBD) El Paso, TX', 'Festival Fiesta Classic (FEB 13-15) Phoenix, AZ'] },
-      { month: 'March', events: ['Alb. Preliminary (MAR TBD) Alb. NM'] },
-      { month: 'April', events: ['Red Rock Rave (APR 16-18) Las Vegas, NV, or Lone Star Classic (APR 16-18) Houston, TX, or Far Western (APR 23-25) Reno, NV'] },
-      { month: 'May', events: ['SURVA Championship (MAY TBD) Alb. NM'] },
+      { month: 'December', events: ['DCVA Candy Cane Challenge (TBD), Alb. NM'] },
+      { month: 'January', events: ['Chili Spike (TBD), Alb. NM', 'Tucson Cactus Invitational (TBD), Tucson, AZ'] },
+      { month: 'February', events: ['El Paso Region Preliminary (TBD), El Paso, TX', 'Festival Fiesta Classic (TBD), Phoenix, AZ'] },
+      { month: 'March', events: ['Alb. Preliminary (TBD), Alb. NM'] },
+      { month: 'April', events: ['Red Rock Rave (TBD), Las Vegas, NV, or Lone Star Classic (TBD), Houston, TX, or Far Western (TBD), Reno, NV'] },
+      { month: 'May', events: ['SURVA Championship (TBD), Alb. NM'] },
     ],
   },
 ];
@@ -52,7 +52,7 @@ function LevelSection({ level }) {
     <div className="max-w-4xl mx-auto">
       <h2 className="font-display text-4xl font-bold text-ink mb-4 text-center uppercase tracking-tight">{level.name}</h2>
       <div className="h-1 w-20 bg-maroon mx-auto mb-10 rule-cut" />
-      <p className="text-center text-ink/60 text-sm mb-8">2026-2027 Angels {level.name} Schedule &amp; Cost</p>
+      <p className="text-center text-ink/60 text-sm mb-8">{level.name} Schedule &amp; Cost</p>
 
       <div className="card-cut bg-white p-8 md:p-10">
         {level.schedule.map((month, index) => (
@@ -75,18 +75,18 @@ function LevelSection({ level }) {
       <div className="space-y-4 mt-6">
         <div className="card-cut bg-taupe-light p-6">
           <p className="text-xs font-bold text-maroon uppercase tracking-wider mb-1">Uniform package</p>
-          <p className="text-ink font-medium">$600 due at team acceptance (no later than July 25)</p>
+          <p className="text-ink font-medium">$600 due at team acceptance (TBD)</p>
         </div>
         <div className="card-cut bg-taupe-light p-6">
           <p className="text-xs font-bold text-maroon uppercase tracking-wider mb-1">Tournament package</p>
-          <p className="text-ink font-medium">$600 due September 1</p>
+          <p className="text-ink font-medium">$600 due TBD</p>
         </div>
         <div className="card-cut bg-taupe-light p-6">
           <p className="text-xs font-bold text-maroon uppercase tracking-wider mb-1">Payment plan</p>
           <p className="text-ink font-medium mb-3">Payment due the 1st week of the month</p>
           <ul className="text-ink space-y-1">
-            {['1 Oct', '1 Nov', '1 Dec', '1 Jan'].map((date) => (
-              <li key={date} className="flex justify-between gap-4 border-t border-taupe/70 pt-2">
+            {['TBD', 'TBD', 'TBD', 'TBD'].map((date, index) => (
+              <li key={`${date}-${index}`} className="flex justify-between gap-4 border-t border-taupe/70 pt-2">
                 <span>{date}</span>
                 <span className="font-bold">{level.monthly}</span>
               </li>
@@ -137,7 +137,7 @@ export default function ClubTeams() {
             <Link to="/coaches" className="font-bold text-maroon hover:text-maroon-dark">2026-2027 Coaching Staff</Link>.
           </p>
           <p className="text-ink/80 mt-3">
-            2026-2027 team schedules, practice times, and payment plans are on the{' '}
+            For this season’s tournament dates, practice times, and payment plans, see the{' '}
             <Link to="/teams" className="font-bold text-maroon hover:text-maroon-dark">Teams</Link> page.
           </p>
         </div>

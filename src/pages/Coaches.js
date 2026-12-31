@@ -62,6 +62,18 @@ const coaches = [
       'In addition to his coaching experience, Dylan continued to compete for many years in local indoor and outdoor volleyball leagues, gaining valuable experience across multiple styles of play. His background as both a player and coach allows him to connect with athletes of all skill levels while emphasizing teamwork, fundamentals, and a strong understanding of the game.',
     ],
   },
+  {
+    name: 'Melanie Esquibel',
+    paragraphs: [],
+  },
+  {
+    name: 'Alexis Geuss',
+    paragraphs: [],
+  },
+  {
+    name: 'Alyssa Sauter',
+    paragraphs: [],
+  },
 ];
 
 export default function Coaches() {
@@ -90,7 +102,9 @@ export default function Coaches() {
                 </div>
                 <div>
                   <h2 className="text-2xl font-bold text-ink">{coach.name}</h2>
-                  <p className="text-sm font-semibold text-maroon mt-1">{coach.title}</p>
+                  {coach.title && (
+                    <p className="text-sm font-semibold text-maroon mt-1">{coach.title}</p>
+                  )}
                   {coach.level && (
                     <p className="text-[11px] font-bold text-white uppercase tracking-wide mt-3 inline-block bg-ink px-2.5 py-1.5">
                       {coach.level}
@@ -99,9 +113,13 @@ export default function Coaches() {
                 </div>
               </div>
               <div className="space-y-4 text-ink/80 leading-relaxed">
-                {coach.paragraphs.map((paragraph) => (
-                  <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-                ))}
+                {coach.paragraphs && coach.paragraphs.length > 0 ? (
+                  coach.paragraphs.map((paragraph) => (
+                    <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+                  ))
+                ) : (
+                  <p className="italic">Bio coming soon</p>
+                )}
               </div>
             </article>
           ))}
